@@ -54,7 +54,7 @@ class ServerConfig:
     get_cookie: bool = False
     clear_keychain: bool = False
     # HTTP transport configuration
-    host: str = "127.0.0.1"
+    host: str = "0.0.0.0"
     port: int = 8000
     path: str = "/mcp"
 

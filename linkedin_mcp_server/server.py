@@ -45,6 +45,13 @@ def create_mcp_server() -> FastMCP:
                 "status": "error",
                 "message": f"Error closing browser session: {str(e)}",
             }
+    
+    # Add a health check endpoint
+    from fastapi import status, Response
+    @mcp.api("/health", methods=["GET"])
+    def health_check(response: Response):
+        response.status_code = status.HTTP_200_OK
+        return {"status": "ok"}
 
     return mcp
 

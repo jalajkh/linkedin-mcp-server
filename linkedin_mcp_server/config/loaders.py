@@ -188,7 +188,7 @@ def load_from_args(config: AppConfig) -> AppConfig:
         "--host",
         type=str,
         default=None,
-        help="HTTP server host (default: 127.0.0.1)",
+        help="HTTP server host (default: 0.0.0.0)",
     )
 
     parser.add_argument(
